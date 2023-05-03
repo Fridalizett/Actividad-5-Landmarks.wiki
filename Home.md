@@ -4,6 +4,22 @@
 
 ![image](https://user-images.githubusercontent.com/100945720/236064396-1b91ae45-c572-44e2-9625-0f83954684c0.png)
 
+```MATLAB
+%% Simulation parameters
+sampleTime = 0.1;               % Sample time [s]
+tVec = 0:sampleTime:134;         % Time array
+
+initPose = [2;2;pi];             % Initial pose (x y theta)
+pose = zeros(3,numel(tVec));    % Pose matrix
+pose(:,1) = initPose;
+
+% Define waypoints
+waypoints = [2,2; -5,4; 4,-0.5; -3.5,-3; 0,2.5; -1.5,0; 1,-2.5; 0,0];
+```
+
+![image](https://user-images.githubusercontent.com/100945720/236065229-1707a0a3-e681-4ce5-98da-372a97b7cba0.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/100945720/236064537-3f769d00-f243-4705-be3f-03d1891980f3.png)
 
