@@ -2,6 +2,8 @@
 
 ### Implementar el código requerido para generar el seguimiento de los siguientes waypoints (puntos de referencia), ajustando el tiempo de muestreo: “sampleTime”, vector de tiempo: “tVec”, pose inicial: “initPose”, y los waypoints: “waypoints”
 
+Trayectoria 1
+
 ![image](https://user-images.githubusercontent.com/100945720/236064396-1b91ae45-c572-44e2-9625-0f83954684c0.png)
 
 ```MATLAB
@@ -20,6 +22,7 @@ waypoints = [2,2; -5,4; 4,-0.5; -3.5,-3; 0,2.5; -1.5,0; 1,-2.5; 0,0];
 ![image](https://user-images.githubusercontent.com/100945720/236065229-1707a0a3-e681-4ce5-98da-372a97b7cba0.png)
 
 
+Trayectoria 2
 
 ![image](https://user-images.githubusercontent.com/100945720/236064537-3f769d00-f243-4705-be3f-03d1891980f3.png)
 
@@ -31,16 +34,20 @@ waypoints = [2,2; -5,4; 4,-0.5; -3.5,-3; 0,2.5; -1.5,0; 1,-2.5; 0,0];
 
 ### Generar los waypoints (puntos de referencia) necesarios para obtener las siguientes trayectorias, ajustando el tiempo de muestreo: “sampleTime”, vector de tiempo: “tVec”, pose inicial: “initPose”, y los waypoints: “waypoints”
 
+Figura 1 (perro)
+
 ![image](https://user-images.githubusercontent.com/100945720/236064997-376d371d-a63d-4a1b-985e-1f55debfdc63.png)
 
 ```Matlab
 ```
 
+Figura 2 (flor)
 
 ![image](https://user-images.githubusercontent.com/100945720/236065053-27ad7c27-010a-4854-aa07-822600d2a3dd.png)
 
 ```Matlab
 ```
+Figura 3 (cereza)
 
 ![image](https://user-images.githubusercontent.com/100945720/236065104-fc5357ca-8196-48a2-adc9-8d34c9a07717.png)
 
