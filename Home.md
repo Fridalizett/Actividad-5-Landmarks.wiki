@@ -27,9 +27,38 @@ Trayectoria 2
 ![image](https://user-images.githubusercontent.com/100945720/236064537-3f769d00-f243-4705-be3f-03d1891980f3.png)
 
 ```Matlab
+%% Simulation parameters
+sampleTime = 0.1;               % Sample time [s]
+tVec = 0:sampleTime:165;         % Time array
+
+initPose = [2;5;2*pi/4];             % Initial pose (x y theta)
+pose = zeros(3,numel(tVec));    % Pose matrix
+pose(:,1) = initPose;
+
+% Define waypoints
+waypoints = [2,5; -5,3; -5,-2; 2,-5; 5,2; -3,2; -4,-4; 4,-3];
 ```
+![image](https://user-images.githubusercontent.com/100945720/236070766-161c365a-0bab-4c1d-bba0-144131f451dc.png)
+
+
+Trayectoria 3
 
 ![image](https://user-images.githubusercontent.com/100945720/236064650-4b5088d8-ad60-42b7-8796-393145b8dc25.png)
+
+```Matlab
+%% Simulation parameters
+sampleTime = 0.1;               % Sample time [s]
+tVec = 0:sampleTime:115;         % Time array
+
+initPose = [-3;4;-pi/4];             % Initial pose (x y theta)
+pose = zeros(3,numel(tVec));    % Pose matrix
+pose(:,1) = initPose;
+
+% Define waypoints
+waypoints = [-3,4; 3,3; 1,-3; -1,-1; 1,4; -3,-4; 2,-1];
+```
+
+![image](https://user-images.githubusercontent.com/100945720/236073407-7d4c1767-3cb0-4f27-ab26-6de839cd80d5.png)
 
 
 ### Generar los waypoints (puntos de referencia) necesarios para obtener las siguientes trayectorias, ajustando el tiempo de muestreo: “sampleTime”, vector de tiempo: “tVec”, pose inicial: “initPose”, y los waypoints: “waypoints”
