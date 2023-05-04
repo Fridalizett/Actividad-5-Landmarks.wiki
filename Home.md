@@ -93,4 +93,17 @@ Figura 3 (cereza)
 ![image](https://user-images.githubusercontent.com/100945720/236065104-fc5357ca-8196-48a2-adc9-8d34c9a07717.png)
 
 ```Matlab
+%% Simulation parameters
+sampleTime = 0.1;               % Sample time [s]
+tVec = 0:sampleTime:160;         % Time array
+
+initPose = [5;1;-2*pi];             % Initial pose (x y theta)
+pose = zeros(3,numel(tVec));    % Pose matrix
+pose(:,1) = initPose;
+
+% Define waypoints
+%cereza
+waypoints = [5,1; 3,3; 3,5; 5,7; 7,7; 8,6; 7,5; 6,6; 7,5; 8,5; 7,5; 8,6; 10,9; 8,11; 6,11; 4,9; 10,9; 8,6; 9,5; 9,3; 7,1; 5,1];
+
 ```
+![image](https://user-images.githubusercontent.com/100945720/236130815-e873299f-e07c-41f8-896e-9ad8ccaa4e69.png)
