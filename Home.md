@@ -75,7 +75,21 @@ Figura 2 (flor)
 ![image](https://user-images.githubusercontent.com/100945720/236065053-27ad7c27-010a-4854-aa07-822600d2a3dd.png)
 
 ```Matlab
+%% Simulation parameters
+sampleTime = 0.01;               % Sample time [s]
+tVec = 0:sampleTime:230;         % Time array
+
+initPose = [4;1;pi];             % Initial pose (x y theta)
+pose = zeros(3,numel(tVec));    % Pose matrix
+pose(:,1) = initPose;
+
+% Define waypoints
+%flor
+waypoints = [4,1; 2,1; 0,3; 2,3; 4,1; 6,1; 8,3; 6,3; 4,1; 4,5; 2,3; 2,5; 0,5; 2,7; 0,9; 2,9; 2,11; 4,9; 6,11; 6,9; 8,9; 6,7; 8,5; 6,5; 6,3; 3,6; 3,8; 5,8; 5,6; 3,6];
 ```
+![image](https://user-images.githubusercontent.com/100945720/236122490-18ae0fda-808f-4f4a-b51f-311a0ca0d7c4.png)
+
+
 Figura 3 (cereza)
 
 ![image](https://user-images.githubusercontent.com/100945720/236065104-fc5357ca-8196-48a2-adc9-8d34c9a07717.png)
