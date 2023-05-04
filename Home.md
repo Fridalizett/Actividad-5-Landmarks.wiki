@@ -9,7 +9,7 @@ Trayectoria 1
 ```MATLAB
 %% Simulation parameters
 sampleTime = 0.1;               % Sample time [s]
-tVec = 0:sampleTime:134;         % Time array
+tVec = 0:sampleTime:135;         % Time array
 
 initPose = [2;2;pi];             % Initial pose (x y theta)
 pose = zeros(3,numel(tVec));    % Pose matrix
@@ -18,9 +18,7 @@ pose(:,1) = initPose;
 % Define waypoints
 waypoints = [2,2; -5,4; 4,-0.5; -3.5,-3; 0,2.5; -1.5,0; 1,-2.5; 0,0];
 ```
-
-![image](https://user-images.githubusercontent.com/100945720/236065229-1707a0a3-e681-4ce5-98da-372a97b7cba0.png)
-
+![image](https://user-images.githubusercontent.com/100945720/236124267-f6f61cfd-2eae-40ee-939b-d699d67fa4c6.png)
 
 Trayectoria 2
 
@@ -38,7 +36,7 @@ pose(:,1) = initPose;
 % Define waypoints
 waypoints = [2,5; -5,3; -5,-2; 2,-5; 5,2; -3,2; -4,-4; 4,-3];
 ```
-![image](https://user-images.githubusercontent.com/100945720/236070766-161c365a-0bab-4c1d-bba0-144131f451dc.png)
+![image](https://user-images.githubusercontent.com/100945720/236125479-e13c3780-0272-4931-b9e7-fe93114e0e8d.png)
 
 
 Trayectoria 3
