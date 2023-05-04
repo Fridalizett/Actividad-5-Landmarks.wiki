@@ -46,7 +46,7 @@ Trayectoria 3
 ```Matlab
 %% Simulation parameters
 sampleTime = 0.1;               % Sample time [s]
-tVec = 0:sampleTime:115;         % Time array
+tVec = 0:sampleTime:117;         % Time array
 
 initPose = [-3;4;-pi/4];             % Initial pose (x y theta)
 pose = zeros(3,numel(tVec));    % Pose matrix
@@ -55,8 +55,8 @@ pose(:,1) = initPose;
 % Define waypoints
 waypoints = [-3,4; 3,3; 1,-3; -1,-1; 1,4; -3,-4; 2,-1];
 ```
+![image](https://user-images.githubusercontent.com/100945720/236126633-45390aee-7656-455f-a51f-70efd8fab4d9.png)
 
-![image](https://user-images.githubusercontent.com/100945720/236073407-7d4c1767-3cb0-4f27-ab26-6de839cd80d5.png)
 
 
 ### Generar los waypoints (puntos de referencia) necesarios para obtener las siguientes trayectorias, ajustando el tiempo de muestreo: “sampleTime”, vector de tiempo: “tVec”, pose inicial: “initPose”, y los waypoints: “waypoints”
