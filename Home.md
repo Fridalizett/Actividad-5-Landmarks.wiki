@@ -66,6 +66,19 @@ Figura 1 (perro)
 ![image](https://user-images.githubusercontent.com/100945720/236064997-376d371d-a63d-4a1b-985e-1f55debfdc63.png)
 
 ```Matlab
+%% Simulation parameters
+sampleTime = 0.1;               % Sample time [s]
+tVec = 0:sampleTime:160;         % Time array
+
+initPose = [5;1;-2*pi];             % Initial pose (x y theta)
+pose = zeros(3,numel(tVec));    % Pose matrix
+pose(:,1) = initPose;
+
+% Define waypoints
+%perro
+waypoints = [-4,3; -5,2; -5,3; -3,3; -3,4; -1,4; -2,3; -2,4.3; 0,5; -1,6; -1,4.8; 0,5; 1,5; 1,4; 1,6; 2,3; 1,2; 2,3; 1,6; 3,2; 5,0; 0,-2; 0,-1; 4,1; 0,-1; -1,0; -4,0; -3,1; -2,1; -3,1; -4,0; -5,2];
+
+
 ```
 
 Figura 2 (flor)
