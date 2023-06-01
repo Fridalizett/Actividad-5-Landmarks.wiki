@@ -78,8 +78,8 @@ pose(:,1) = initPose;
 %perro
 waypoints = [-4,3; -5,2; -5,3; -3,3; -3,4; -1,4; -2,3; -2,4.3; 0,5; -1,6; -1,4.8; 0,5; 1,5; 1,4; 1,6; 2,3; 1,2; 2,3; 1,6; 3,2; 5,0; 0,-2; 0,-1; 4,1; 0,-1; -1,0; -4,0; -3,1; -2,1; -3,1; -4,0; -5,2];
 
-
 ```
+
 
 Figura 2 (flor)
 
@@ -120,3 +120,5 @@ waypoints = [5,1; 3,3; 3,5; 5,7; 7,7; 8,6; 7,5; 6,6; 7,5; 8,5; 7,5; 8,6; 10,9; 8
 
 ```
 ![image](https://user-images.githubusercontent.com/100945720/236130815-e873299f-e07c-41f8-896e-9ad8ccaa4e69.png)
+
+Para definir cada uno de los landmarks es importante considerar el vector de tiempo, ya que el tiempo de simulación cambiará conforme al número de puntos que se piden. Este método es uno de los más efectivos a mi consideración ya que es resulta mucho más seguro que el punto llegará a la pocisión deseada, siguiendo una ruta establecida. 
